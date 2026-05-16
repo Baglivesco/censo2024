@@ -1,0 +1,54 @@
+========================================
+ SUMATORIAS CENSO BOLIVIA 2024 (INE)
+========================================
+
+--- SUMATORIA POR DEPARTAMENTO ---
+Departamento        Hombres     Mujeres     Total       
+--------------------------------------------------------
+Santa Cruz          1411020     1445832     2856852     
+La Paz              1221939     1279561     2501500     
+Cochabamba          631052      653759      1284811     
+Tarija              238580      242346      480926      
+Chuquisaca          188104      196577      384681      
+Oruro               163932      166688      330620      
+Beni                160153      162494      322647      
+Potosi              157915      159750      317665      
+Pando               37959       38239       76198       
+
+--- SUMATORIA POR DEPARTAMENTO Y MUNICIPIO ---
+Departamento        Municipio                     Hombres     Mujeres     Total       
+--------------------------------------------------------------------------------------
+Santa Cruz          Santa Cruz de la Sierra       1167674     1199341     2367015     
+La Paz              La Paz                        624860      655216      1280076     
+La Paz              El Alto                       522956      547493      1070449     
+Cochabamba          Cochabamba                    347735      365039      712774      
+Chuquisaca          Sucre                         153787      160444      314231      
+Cochabamba          Sacaba                        150399      152819      303218      
+Oruro               Oruro                         147622      150263      297885      
+Tarija              Tarija                        134685      136995      271680      
+Cochabamba          Quillacollo                   132918      135901      268819      
+Santa Cruz          Warnes                        127228      128807      256035      
+Potosi              Potosi                        127228      128807      256035      
+Santa Cruz          Montero                       116118      117684      233802      
+Tarija              Yacuiba                       103895      105351      209246      
+Beni                Riberalta                     87480       88073       175553      
+La Paz              Viacha                        74123       76852       150975      
+Beni                Trinidad                      72673       74421       147094      
+Pando               Cobija                        37959       38239       76198       
+Potosi              Llallagua                     30687       30943       61630       
+Chuquisaca          Monteagudo                    20608       21744       42352       
+Oruro               Huanuni                       16310       16425       32735       
+Chuquisaca          Camargo                       13709       14389       28098       
+
+--- SUMATORIA POR DEPARTAMENTO Y SEXO ---
+Departamento        Hombres        Mujeres        Total       
+--------------------------------------------------------------
+Santa Cruz          1411020        1445832        2856852     
+La Paz              1221939        1279561        2501500     
+Cochabamba          631052         653759         1284811     
+Tarija              238580         242346         480926      
+Chuquisaca          188104         196577         384681      
+Oruro               163932         166688         330620      
+Beni                160153         162494         322647      
+Potosi              157915         159750         317665      
+Pando               37959          38239          76198       

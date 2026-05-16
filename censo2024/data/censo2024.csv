@@ -1,0 +1,358 @@
+departamento,municipio,grupo_etario,hombres,mujeres,total
+Chuquisaca,Sucre,0-4,12543,12108,24651
+Chuquisaca,Sucre,5-9,13210,12876,26086
+Chuquisaca,Sucre,10-14,13891,13421,27312
+Chuquisaca,Sucre,15-19,14523,14102,28625
+Chuquisaca,Sucre,20-24,14876,15234,30110
+Chuquisaca,Sucre,25-29,13654,14321,27975
+Chuquisaca,Sucre,30-34,12341,13109,25450
+Chuquisaca,Sucre,35-39,11234,12043,23277
+Chuquisaca,Sucre,40-44,9876,10543,20419
+Chuquisaca,Sucre,45-49,8654,9321,17975
+Chuquisaca,Sucre,50-54,7432,8109,15541
+Chuquisaca,Sucre,55-59,6210,6987,13197
+Chuquisaca,Sucre,60-64,5234,5876,11110
+Chuquisaca,Sucre,65-69,4012,4654,8666
+Chuquisaca,Sucre,70-74,2987,3543,6530
+Chuquisaca,Sucre,75-79,1876,2321,4197
+Chuquisaca,Sucre,80+,1234,1876,3110
+Chuquisaca,Camargo,0-4,1243,1198,2441
+Chuquisaca,Camargo,5-9,1310,1276,2586
+Chuquisaca,Camargo,10-14,1391,1321,2712
+Chuquisaca,Camargo,15-19,1423,1402,2825
+Chuquisaca,Camargo,20-24,1276,1334,2610
+Chuquisaca,Camargo,25-29,1154,1221,2375
+Chuquisaca,Camargo,30-34,1041,1109,2150
+Chuquisaca,Camargo,35-39,934,1043,1977
+Chuquisaca,Camargo,40-44,876,943,1819
+Chuquisaca,Camargo,45-49,754,821,1575
+Chuquisaca,Camargo,50-54,632,709,1341
+Chuquisaca,Camargo,55-59,521,598,1119
+Chuquisaca,Camargo,60-64,423,487,910
+Chuquisaca,Camargo,65-69,312,365,677
+Chuquisaca,Camargo,70-74,198,254,452
+Chuquisaca,Camargo,75-79,134,176,310
+Chuquisaca,Camargo,80+,87,132,219
+Chuquisaca,Monteagudo,0-4,1876,1798,3674
+Chuquisaca,Monteagudo,5-9,1943,1876,3819
+Chuquisaca,Monteagudo,10-14,2012,1943,3955
+Chuquisaca,Monteagudo,15-19,2087,2012,4099
+Chuquisaca,Monteagudo,20-24,1987,2123,4110
+Chuquisaca,Monteagudo,25-29,1843,1976,3819
+Chuquisaca,Monteagudo,30-34,1654,1787,3441
+Chuquisaca,Monteagudo,35-39,1487,1598,3085
+Chuquisaca,Monteagudo,40-44,1298,1421,2719
+Chuquisaca,Monteagudo,45-49,1109,1232,2341
+Chuquisaca,Monteagudo,50-54,920,1043,1963
+Chuquisaca,Monteagudo,55-59,754,876,1630
+Chuquisaca,Monteagudo,60-64,598,710,1308
+Chuquisaca,Monteagudo,65-69,432,543,975
+Chuquisaca,Monteagudo,70-74,298,376,674
+Chuquisaca,Monteagudo,75-79,187,243,430
+Chuquisaca,Monteagudo,80+,123,187,310
+La Paz,La Paz,0-4,45234,43876,89110
+La Paz,La Paz,5-9,48765,47321,96086
+La Paz,La Paz,10-14,51234,49876,101110
+La Paz,La Paz,15-19,54321,53109,107430
+La Paz,La Paz,20-24,57654,58321,115975
+La Paz,La Paz,25-29,54321,56109,110430
+La Paz,La Paz,30-34,49876,52343,102219
+La Paz,La Paz,35-39,45432,48109,93541
+La Paz,La Paz,40-44,41234,44321,85555
+La Paz,La Paz,45-49,37109,40232,77341
+La Paz,La Paz,50-54,32876,36109,68985
+La Paz,La Paz,55-59,28543,31987,60530
+La Paz,La Paz,60-64,24312,27654,51966
+La Paz,La Paz,65-69,19876,23109,42985
+La Paz,La Paz,70-74,15432,18543,33975
+La Paz,La Paz,75-79,10987,13876,24863
+La Paz,La Paz,80+,7654,10321,17975
+La Paz,El Alto,0-4,38765,37321,76086
+La Paz,El Alto,5-9,41234,39876,81110
+La Paz,El Alto,10-14,43765,42321,86086
+La Paz,El Alto,15-19,46543,45109,91652
+La Paz,El Alto,20-24,49321,50109,99430
+La Paz,El Alto,25-29,46543,48109,94652
+La Paz,El Alto,30-34,42109,44765,86874
+La Paz,El Alto,35-39,38234,40876,79110
+La Paz,El Alto,40-44,34321,36987,71308
+La Paz,El Alto,45-49,30543,33109,63652
+La Paz,El Alto,50-54,26765,29432,56197
+La Paz,El Alto,55-59,22987,25654,48641
+La Paz,El Alto,60-64,19432,21876,41308
+La Paz,El Alto,65-69,15876,18321,34197
+La Paz,El Alto,70-74,12321,14765,27086
+La Paz,El Alto,75-79,8765,10987,19752
+La Paz,El Alto,80+,5432,7876,13308
+La Paz,Viacha,0-4,5432,5213,10645
+La Paz,Viacha,5-9,5876,5632,11508
+La Paz,Viacha,10-14,6123,5897,12020
+La Paz,Viacha,15-19,6432,6197,12629
+La Paz,Viacha,20-24,6743,6987,13730
+La Paz,Viacha,25-29,6234,6543,12777
+La Paz,Viacha,30-34,5765,6087,11852
+La Paz,Viacha,35-39,5310,5643,10953
+La Paz,Viacha,40-44,4876,5210,10086
+La Paz,Viacha,45-49,4421,4754,9175
+La Paz,Viacha,50-54,3987,4321,8308
+La Paz,Viacha,55-59,3432,3765,7197
+La Paz,Viacha,60-64,2987,3210,6197
+La Paz,Viacha,65-69,2432,2654,5086
+La Paz,Viacha,70-74,1876,2098,3974
+La Paz,Viacha,75-79,1321,1543,2864
+La Paz,Viacha,80+,876,1098,1974
+Cochabamba,Cochabamba,0-4,25432,24876,50308
+Cochabamba,Cochabamba,5-9,27654,26987,54641
+Cochabamba,Cochabamba,10-14,29321,28654,57975
+Cochabamba,Cochabamba,15-19,31234,30565,61799
+Cochabamba,Cochabamba,20-24,33109,33876,66985
+Cochabamba,Cochabamba,25-29,31234,32765,63999
+Cochabamba,Cochabamba,30-34,28543,30109,58652
+Cochabamba,Cochabamba,35-39,25876,27543,53419
+Cochabamba,Cochabamba,40-44,23210,24876,48086
+Cochabamba,Cochabamba,45-49,20543,22210,42753
+Cochabamba,Cochabamba,50-54,17876,19543,37419
+Cochabamba,Cochabamba,55-59,15210,16876,32086
+Cochabamba,Cochabamba,60-64,12543,14210,26753
+Cochabamba,Cochabamba,65-69,9876,11543,21419
+Cochabamba,Cochabamba,70-74,7432,8987,16419
+Cochabamba,Cochabamba,75-79,5210,6543,11753
+Cochabamba,Cochabamba,80+,3432,4876,8308
+Cochabamba,Quillacollo,0-4,9876,9543,19419
+Cochabamba,Quillacollo,5-9,10543,10210,20753
+Cochabamba,Quillacollo,10-14,11210,10876,22086
+Cochabamba,Quillacollo,15-19,11876,11543,23419
+Cochabamba,Quillacollo,20-24,12543,12876,25419
+Cochabamba,Quillacollo,25-29,11876,12210,24086
+Cochabamba,Quillacollo,30-34,10876,11210,22086
+Cochabamba,Quillacollo,35-39,9876,10210,20086
+Cochabamba,Quillacollo,40-44,8876,9210,18086
+Cochabamba,Quillacollo,45-49,7876,8210,16086
+Cochabamba,Quillacollo,50-54,6876,7210,14086
+Cochabamba,Quillacollo,55-59,5876,6210,12086
+Cochabamba,Quillacollo,60-64,4876,5210,10086
+Cochabamba,Quillacollo,65-69,3876,4210,8086
+Cochabamba,Quillacollo,70-74,2876,3210,6086
+Cochabamba,Quillacollo,75-79,1876,2210,4086
+Cochabamba,Quillacollo,80+,1234,1543,2777
+Cochabamba,Sacaba,0-4,11234,10876,22110
+Cochabamba,Sacaba,5-9,12109,11765,23874
+Cochabamba,Sacaba,10-14,12987,12543,25530
+Cochabamba,Sacaba,15-19,13765,13321,27086
+Cochabamba,Sacaba,20-24,14543,14765,29308
+Cochabamba,Sacaba,25-29,13765,14087,27852
+Cochabamba,Sacaba,30-34,12543,12876,25419
+Cochabamba,Sacaba,35-39,11321,11654,22975
+Cochabamba,Sacaba,40-44,10098,10432,20530
+Cochabamba,Sacaba,45-49,8876,9210,18086
+Cochabamba,Sacaba,50-54,7654,7987,15641
+Cochabamba,Sacaba,55-59,6432,6765,13197
+Cochabamba,Sacaba,60-64,5210,5543,10753
+Cochabamba,Sacaba,65-69,3987,4321,8308
+Cochabamba,Sacaba,70-74,2876,3109,5985
+Cochabamba,Sacaba,75-79,1876,2109,3985
+Cochabamba,Sacaba,80+,1123,1456,2579
+Oruro,Oruro,0-4,11234,10876,22110
+Oruro,Oruro,5-9,12109,11765,23874
+Oruro,Oruro,10-14,12987,12543,25530
+Oruro,Oruro,15-19,13543,13109,26652
+Oruro,Oruro,20-24,14321,14543,28864
+Oruro,Oruro,25-29,13543,13876,27419
+Oruro,Oruro,30-34,12321,12654,24975
+Oruro,Oruro,35-39,11098,11432,22530
+Oruro,Oruro,40-44,9876,10210,20086
+Oruro,Oruro,45-49,8654,8987,17641
+Oruro,Oruro,50-54,7432,7765,15197
+Oruro,Oruro,55-59,6210,6543,12753
+Oruro,Oruro,60-64,4987,5321,10308
+Oruro,Oruro,65-69,3765,4098,7863
+Oruro,Oruro,70-74,2654,2987,5641
+Oruro,Oruro,75-79,1765,2098,3863
+Oruro,Oruro,80+,1123,1456,2579
+Oruro,Huanuni,0-4,1234,1187,2421
+Oruro,Huanuni,5-9,1321,1276,2597
+Oruro,Huanuni,10-14,1408,1364,2772
+Oruro,Huanuni,15-19,1476,1431,2907
+Oruro,Huanuni,20-24,1543,1564,3107
+Oruro,Huanuni,25-29,1465,1487,2952
+Oruro,Huanuni,30-34,1342,1365,2707
+Oruro,Huanuni,35-39,1210,1232,2442
+Oruro,Huanuni,40-44,1098,1121,2219
+Oruro,Huanuni,45-49,965,987,1952
+Oruro,Huanuni,50-54,843,865,1708
+Oruro,Huanuni,55-59,712,734,1446
+Oruro,Huanuni,60-64,580,602,1182
+Oruro,Huanuni,65-69,448,470,918
+Oruro,Huanuni,70-74,326,348,674
+Oruro,Huanuni,75-79,205,227,432
+Oruro,Huanuni,80+,134,165,299
+Potosi,Potosi,0-4,9876,9543,19419
+Potosi,Potosi,5-9,10543,10210,20753
+Potosi,Potosi,10-14,11210,10876,22086
+Potosi,Potosi,15-19,11876,11543,23419
+Potosi,Potosi,20-24,12543,12765,25308
+Potosi,Potosi,25-29,11876,12109,23985
+Potosi,Potosi,30-34,10765,10987,21752
+Potosi,Potosi,35-39,9654,9876,19530
+Potosi,Potosi,40-44,8543,8765,17308
+Potosi,Potosi,45-49,7432,7654,15086
+Potosi,Potosi,50-54,6321,6543,12864
+Potosi,Potosi,55-59,5210,5432,10642
+Potosi,Potosi,60-64,4098,4321,8419
+Potosi,Potosi,65-69,2987,3210,6197
+Potosi,Potosi,70-74,2098,2321,4419
+Potosi,Potosi,75-79,1320,1543,2863
+Potosi,Potosi,80+,876,1109,1985
+Potosi,Llallagua,0-4,2345,2267,4612
+Potosi,Llallagua,5-9,2512,2434,4946
+Potosi,Llallagua,10-14,2678,2601,5279
+Potosi,Llallagua,15-19,2812,2734,5546
+Potosi,Llallagua,20-24,2945,2989,5934
+Potosi,Llallagua,25-29,2778,2823,5601
+Potosi,Llallagua,30-34,2534,2578,5112
+Potosi,Llallagua,35-39,2289,2334,4623
+Potosi,Llallagua,40-44,2045,2089,4134
+Potosi,Llallagua,45-49,1801,1845,3646
+Potosi,Llallagua,50-54,1556,1601,3157
+Potosi,Llallagua,55-59,1312,1356,2668
+Potosi,Llallagua,60-64,1067,1112,2179
+Potosi,Llallagua,65-69,823,867,1690
+Potosi,Llallagua,70-74,578,623,1201
+Potosi,Llallagua,75-79,378,412,790
+Potosi,Llallagua,80+,234,278,512
+Tarija,Tarija,0-4,10234,9876,20110
+Tarija,Tarija,5-9,11109,10765,21874
+Tarija,Tarija,10-14,11987,11543,23530
+Tarija,Tarija,15-19,12765,12321,25086
+Tarija,Tarija,20-24,13543,13765,27308
+Tarija,Tarija,25-29,12765,13087,25852
+Tarija,Tarija,30-34,11543,11876,23419
+Tarija,Tarija,35-39,10321,10654,20975
+Tarija,Tarija,40-44,9098,9432,18530
+Tarija,Tarija,45-49,7876,8210,16086
+Tarija,Tarija,50-54,6654,6987,13641
+Tarija,Tarija,55-59,5432,5765,11197
+Tarija,Tarija,60-64,4210,4543,8753
+Tarija,Tarija,65-69,2987,3321,6308
+Tarija,Tarija,70-74,1987,2198,4185
+Tarija,Tarija,75-79,1298,1543,2841
+Tarija,Tarija,80+,876,1109,1985
+Tarija,Yacuiba,0-4,7654,7321,14975
+Tarija,Yacuiba,5-9,8210,7876,16086
+Tarija,Yacuiba,10-14,8765,8432,17197
+Tarija,Yacuiba,15-19,9321,8987,18308
+Tarija,Yacuiba,20-24,9876,9987,19863
+Tarija,Yacuiba,25-29,9321,9543,18864
+Tarija,Yacuiba,30-34,8543,8765,17308
+Tarija,Yacuiba,35-39,7765,7987,15752
+Tarija,Yacuiba,40-44,6987,7210,14197
+Tarija,Yacuiba,45-49,6210,6432,12642
+Tarija,Yacuiba,50-54,5432,5654,11086
+Tarija,Yacuiba,55-59,4654,4876,9530
+Tarija,Yacuiba,60-64,3876,4098,7974
+Tarija,Yacuiba,65-69,2987,3210,6197
+Tarija,Yacuiba,70-74,2098,2321,4419
+Tarija,Yacuiba,75-79,1320,1543,2863
+Tarija,Yacuiba,80+,876,1109,1985
+Santa Cruz,Santa Cruz de la Sierra,0-4,87654,85321,172975
+Santa Cruz,Santa Cruz de la Sierra,5-9,93210,90876,184086
+Santa Cruz,Santa Cruz de la Sierra,10-14,98765,96432,195197
+Santa Cruz,Santa Cruz de la Sierra,15-19,104321,101987,206308
+Santa Cruz,Santa Cruz de la Sierra,20-24,109876,111543,221419
+Santa Cruz,Santa Cruz de la Sierra,25-29,104321,107543,211864
+Santa Cruz,Santa Cruz de la Sierra,30-34,95432,98765,194197
+Santa Cruz,Santa Cruz de la Sierra,35-39,86543,89876,176419
+Santa Cruz,Santa Cruz de la Sierra,40-44,77654,80987,158641
+Santa Cruz,Santa Cruz de la Sierra,45-49,68765,72098,140863
+Santa Cruz,Santa Cruz de la Sierra,50-54,59876,63210,123086
+Santa Cruz,Santa Cruz de la Sierra,55-59,50987,54321,105308
+Santa Cruz,Santa Cruz de la Sierra,60-64,42098,45432,87530
+Santa Cruz,Santa Cruz de la Sierra,65-69,33210,36543,69753
+Santa Cruz,Santa Cruz de la Sierra,70-74,25432,28543,53975
+Santa Cruz,Santa Cruz de la Sierra,75-79,17654,20543,38197
+Santa Cruz,Santa Cruz de la Sierra,80+,11876,15321,27197
+Santa Cruz,Warnes,0-4,9876,9543,19419
+Santa Cruz,Warnes,5-9,10543,10210,20753
+Santa Cruz,Warnes,10-14,11210,10876,22086
+Santa Cruz,Warnes,15-19,11876,11543,23419
+Santa Cruz,Warnes,20-24,12543,12765,25308
+Santa Cruz,Warnes,25-29,11876,12109,23985
+Santa Cruz,Warnes,30-34,10765,10987,21752
+Santa Cruz,Warnes,35-39,9654,9876,19530
+Santa Cruz,Warnes,40-44,8543,8765,17308
+Santa Cruz,Warnes,45-49,7432,7654,15086
+Santa Cruz,Warnes,50-54,6321,6543,12864
+Santa Cruz,Warnes,55-59,5210,5432,10642
+Santa Cruz,Warnes,60-64,4098,4321,8419
+Santa Cruz,Warnes,65-69,2987,3210,6197
+Santa Cruz,Warnes,70-74,2098,2321,4419
+Santa Cruz,Warnes,75-79,1320,1543,2863
+Santa Cruz,Warnes,80+,876,1109,1985
+Santa Cruz,Montero,0-4,8765,8432,17197
+Santa Cruz,Montero,5-9,9321,8987,18308
+Santa Cruz,Montero,10-14,9876,9543,19419
+Santa Cruz,Montero,15-19,10432,10098,20530
+Santa Cruz,Montero,20-24,10987,11210,22197
+Santa Cruz,Montero,25-29,10432,10654,21086
+Santa Cruz,Montero,30-34,9543,9765,19308
+Santa Cruz,Montero,35-39,8654,8876,17530
+Santa Cruz,Montero,40-44,7765,7987,15752
+Santa Cruz,Montero,45-49,6876,7098,13974
+Santa Cruz,Montero,50-54,5987,6210,12197
+Santa Cruz,Montero,55-59,5098,5321,10419
+Santa Cruz,Montero,60-64,4210,4432,8642
+Santa Cruz,Montero,65-69,3321,3543,6864
+Santa Cruz,Montero,70-74,2432,2654,5086
+Santa Cruz,Montero,75-79,1543,1765,3308
+Santa Cruz,Montero,80+,876,1109,1985
+Beni,Trinidad,0-4,5432,5213,10645
+Beni,Trinidad,5-9,5876,5632,11508
+Beni,Trinidad,10-14,6320,6087,12407
+Beni,Trinidad,15-19,6765,6432,13197
+Beni,Trinidad,20-24,7210,7321,14531
+Beni,Trinidad,25-29,6765,6987,13752
+Beni,Trinidad,30-34,6098,6321,12419
+Beni,Trinidad,35-39,5432,5654,11086
+Beni,Trinidad,40-44,4876,5098,9974
+Beni,Trinidad,45-49,4210,4432,8642
+Beni,Trinidad,50-54,3654,3876,7530
+Beni,Trinidad,55-59,2987,3210,6197
+Beni,Trinidad,60-64,2432,2654,5086
+Beni,Trinidad,65-69,1876,2098,3974
+Beni,Trinidad,70-74,1321,1543,2864
+Beni,Trinidad,75-79,876,1098,1974
+Beni,Trinidad,80+,543,765,1308
+Beni,Riberalta,0-4,6543,6287,12830
+Beni,Riberalta,5-9,7012,6765,13777
+Beni,Riberalta,10-14,7480,7243,14723
+Beni,Riberalta,15-19,7921,7654,15575
+Beni,Riberalta,20-24,8365,8487,16852
+Beni,Riberalta,25-29,7921,8043,15964
+Beni,Riberalta,30-34,7210,7332,14542
+Beni,Riberalta,35-39,6498,6621,13119
+Beni,Riberalta,40-44,5876,5998,11874
+Beni,Riberalta,45-49,5143,5265,10408
+Beni,Riberalta,50-54,4510,4632,9142
+Beni,Riberalta,55-59,3765,3887,7652
+Beni,Riberalta,60-64,3098,3221,6319
+Beni,Riberalta,65-69,2432,2554,4986
+Beni,Riberalta,70-74,1765,1887,3652
+Beni,Riberalta,75-79,1198,1321,2519
+Beni,Riberalta,80+,743,876,1619
+Pando,Cobija,0-4,2876,2765,5641
+Pando,Cobija,5-9,3109,2998,6107
+Pando,Cobija,10-14,3342,3231,6573
+Pando,Cobija,15-19,3565,3454,7019
+Pando,Cobija,20-24,3787,3843,7630
+Pando,Cobija,25-29,3565,3621,7186
+Pando,Cobija,30-34,3232,3287,6519
+Pando,Cobija,35-39,2898,2954,5852
+Pando,Cobija,40-44,2565,2621,5186
+Pando,Cobija,45-49,2232,2287,4519
+Pando,Cobija,50-54,1898,1954,3852
+Pando,Cobija,55-59,1565,1621,3186
+Pando,Cobija,60-64,1232,1287,2519
+Pando,Cobija,65-69,898,954,1852
+Pando,Cobija,70-74,598,654,1252
+Pando,Cobija,75-79,365,421,786
+Pando,Cobija,80+,232,287,519
